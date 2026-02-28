@@ -1,0 +1,71 @@
+/* ===== MedDent PRO — Global Theme ===== */
+:root {
+  --primary: #1FB6B2;
+  --primary-dark: #169E9A;
+  --primary-light: #e0f7f7;
+  --blue-dark: #0F3D5E;
+  --bg: #F5F7FA;
+  --text: #334155;
+  --text-muted: #64748b;
+  --surface: #ffffff;
+  --border: #d1dde8;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --danger-light: #fee2e2;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 24px rgba(31, 182, 178, 0.10), 0 1px 4px rgba(0,0,0,0.06);
+  --shadow-lg: 0 8px 40px rgba(31, 182, 178, 0.16), 0 2px 8px rgba(0,0,0,0.08);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Primary buttons */
+.btn-primary,
+.login-submit,
+button[type="submit"].login-submit {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover,
+.login-submit:hover {
+  background: var(--primary-dark);
+}
+
+/* Sidebar / nav dark */
+.sidebar {
+  background: var(--blue-dark);
+  color: #fff;
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+}
+
+/* Tablet friendly buttons */
+@media (max-width: 1024px) {
+  button, .btn, .action-btn, .login-submit {
+    min-height: 48px;
+    font-size: 16px;
+  }
+
+  .modal-box {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    max-width: 100%;
+  }
+
+  table {
+    overflow-x: auto;
+    display: block;
+  }
+}
